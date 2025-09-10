@@ -4,10 +4,48 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="styles.css">
-    <script src="scripts.js"></script>
+    <script src="scripts.js" defer></script>
     <title>Library</title>
 </head>
 <body>
-    
+    <div class="header">
+        <h1 class="header-title">Library for Odin Project</h1>
+    </div>
+    <div class="menu-container">
+        <div class="form-container">
+            <form action="" method="post" class="form">
+                <div class="inputs">
+                    <div class="form-input">
+                        <label for="title">Title</label>
+                        <input type="text" id="title" class="input">
+                    </div>
+                    <div class="form-input">
+                        <label for="author">Author</label>
+                        <input type="text" id="author" class="input">
+                    </div>
+                    <div class="form-input">
+                        <label for="pages">Pages</label>
+                        <input type="number" id="pages" class="input">
+                    </div>
+                    <div class="check-input">
+                        <label for="checkbox">Already Read</label>
+                        <input type="checkbox" id="status" name="Read" value="read">
+                    </div>
+                </div>
+                <div class="submit-btn">
+                    <button type="submit">Add Book</button>
+                </div>
+
+            </form>
+        </div>
+
+        
+    </div>
+    <div class="main-container">
+        <div class="books-container">
+            
+            
+        </div>
+    </div>
 </body>
 </html>
