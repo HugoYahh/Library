@@ -18,6 +18,7 @@ Form.addEventListener("submit", function(event){
     const statusValue = statusData.checked
 
     let newBook = new Book(titleValue,authorValue,pagesValue,statusValue)
+    /*l'appel ne change pas*/ 
     addBookToLibrary(newBook)
     booksContainer.innerHTML=""
     DisplayArray(myLibrary)
@@ -25,18 +26,23 @@ Form.addEventListener("submit", function(event){
 
 const myLibrary=[];
 
-function Book(title,author, pages, status){
-    this.title = title
-    this.author=author
-    this.pages = pages
-    this.status = status
-    this.id = crypto.randomUUID()
-    this.info=function(){
-    let description =`${this.title} written by ${this.author}, ${this.pages} pages, ${status}, id : ${this.id}`
+
+
+
+class Book{
+    constructor(title, author, pages, status){
+        this.title = title;
+        this.author=author;
+        this.pages=pages;
+        this.status=status;
+        this.id=crypto.randomUUID()
+        
+    }
+    get info(){
+        let description =`${this.title} written by ${this.author}, ${this.pages} pages, ${this.status}, id : ${this.id}`;
         return description
     }
 }
-
 
 
 
